@@ -197,11 +197,11 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 
 | Repository | Description | Stack |
 |---|---|---|
+| [**Calories-Advisor-ChatBot**](https://github.com/Abdul-Insighht/Calories-Advisor-ChatBot) | Calories Advisor is a Python-based application designed to help users track and manage their calorie intake.   It pro... | `Python` |
 | [**ai-rcm-automation-platform**](https://github.com/Abdul-Insighht/ai-rcm-automation-platform) | AI-powered, human-supervised US Medical Billing & Revenue Cycle Management (RCM) workbench — FHIR R4, 270/271 eligibi... | `Python` |
 | [**Covid-Detection-from-CT-scan-images-using-TDA**](https://github.com/Abdul-Insighht/Covid-Detection-from-CT-scan-images-using-TDA) | Code-verified AI/ML repository. | `Python` |
 | [**medical-xray-classification**](https://github.com/Abdul-Insighht/medical-xray-classification) | Code-verified AI/ML repository. | `Python` |
 | [**Brain-Tumour-Segmentation**](https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation) | Code-verified AI/ML repository. | `Python` |
-| [**Calories-Advisor-ChatBot**](https://github.com/Abdul-Insighht/Calories-Advisor-ChatBot) | Calories Advisor is a Python-based application designed to help users track and manage their calorie intake.   It pro... | `Python` |
 | [**Kidney-Disease-Classification-DL**](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL) | Code-verified AI/ML repository. | `Jupyter Notebook` |
 
 </details>
