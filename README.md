@@ -300,15 +300,29 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 📈 Contribution Activity
+## 🎮 Contribution Games & Interactive Showcase
 
 <div align="center">
+
+### 👾 Pac-Man Contribution Graph
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
+
+<br><br>
+
+### 🐍 Snake Eating Contributions
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake.svg" />
     <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" width="100%" />
   </picture>
+
 </div>
+
+**Interactive Vision & Gesture Games:** [Subway Surfers Virtual Hand Controller](https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller) · [Gesture-Controlled Snake Game](https://github.com/Abdul-Insighht/snakegame) · [AI Virtual Mouse](https://github.com/Abdul-Insighht/AI-Virtual-Mouse)
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
