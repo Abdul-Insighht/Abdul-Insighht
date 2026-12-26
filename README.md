@@ -1,17 +1,17 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:0891B2&height=210&section=header&text=Hafiz%20Abdul%20Rehman&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%26%20Engineer%20%7C%20Generative%20AI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Computer%20Vision%20%C2%B7%20Medical%20AI&descSize=15&descAlignY=58"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:0891B2&height=200&section=header&text=Hafiz%20Abdul%20Rehman&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%26%20Engineer%20%7C%20Generative%20AI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Computer%20Vision%20%C2%B7%20Medical%20AI&descSize=15&descAlignY=58"/>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Researcher+%26+Engineer;Building+Intelligent+AI+Systems+for+Real-World+Problems;Referring+Remote+Sensing+Segmentation+%26+Optimal+Transport;Autonomous+Multi-Agent+Assistants+%26+Real-Time+Voice+AI&font=Fira+Code&center=true&width=680&height=40&color=00D9FF&vCenter=true&size=18&duration=3800&pause=600" alt="Typing SVG" />
-</div>
+<p align="center">
+  <strong>Building Intelligent AI Systems for Real-World Problems.</strong>
+</p>
 
 <p align="center">
   <a href="#-about-me">About</a> •
   <a href="#-research--publications">Research</a> •
   <a href="#-industry-experience">Experience</a> •
   <a href="#-featured-ai--engineering-projects">Projects</a> •
-  <a href="#-achievements--honors">Achievements</a> •
+  <a href="#-complete-repository-directory-auto-updated">All Repos</a> •
   <a href="#-connect--contact">Contact</a>
 </p>
 
@@ -158,7 +158,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 <!-- REPOS:START -->
 <sub>Automatically synced with all **61 public repositories** on `Abdul-Insighht` (Last updated: `2026-12-26 UTC`).</sub>
 
-### 🔬 Research & Remote Sensing Segmentation (15)
+<details>
+<summary><strong>🔬 Research & Remote Sensing Segmentation (15)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -178,7 +179,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**RRSIS_SAM3**](https://github.com/Abdul-Insighht/RRSIS_SAM3) | Code-verified AI/ML repository. | `Python` |
 | [**Enhanced_RRSIS_Unbalanced_OT_SAM**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_Unbalanced_OT_SAM) | Code-verified AI/ML repository. | `Python` |
 
-### 🤖 Autonomous Agents & Voice AI (8)
+</details>
+
+<details>
+<summary><strong>🤖 Autonomous Agents & Voice AI (8)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -191,7 +195,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**AI-Global-World-Wide-Travel-Assistant-Planner**](https://github.com/Abdul-Insighht/AI-Global-World-Wide-Travel-Assistant-Planner) | An intelligent travel planning application that creates personalized itineraries based on your budget, preferences, a... | `Python` |
 | [**Subway-Surfer-Virtual-Controller**](https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller) | Code-verified AI/ML repository. | `Python` |
 
-### 🏥 Medical AI & Healthcare (6)
+</details>
+
+<details>
+<summary><strong>🏥 Medical AI & Healthcare (6)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -202,7 +209,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**Calories-Advisor-ChatBot**](https://github.com/Abdul-Insighht/Calories-Advisor-ChatBot) | Calories Advisor is a Python-based application designed to help users track and manage their calorie intake.   It pro... | `Python` |
 | [**Kidney-Disease-Classification-DL**](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL) | Code-verified AI/ML repository. | `Jupyter Notebook` |
 
-### 👁️ Computer Vision, Tracking & Edge AI (15)
+</details>
+
+<details>
+<summary><strong>👁️ Computer Vision, Tracking & Edge AI (15)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -222,7 +232,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**caltech101_Image_classification**](https://github.com/Abdul-Insighht/caltech101_Image_classification) | Code-verified AI/ML repository. | `Python` |
 | [**neural_Networks_Digit_Counting_3D**](https://github.com/Abdul-Insighht/neural_Networks_Digit_Counting_3D) | Code-verified AI/ML repository. | `TypeScript` |
 
-### 💬 RAG, LLMs & Conversational AI (5)
+</details>
+
+<details>
+<summary><strong>💬 RAG, LLMs & Conversational AI (5)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -232,7 +245,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**Application-Tracking-System-Using-RAG**](https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG) | This project is an **Applicant Tracking System (ATS)** built with **Python**. It helps manage resumes, job applicatio... | `Python` |
 | [**Text-to-SQL-Assistent**](https://github.com/Abdul-Insighht/Text-to-SQL-Assistent) | An **AI-driven Streamlit application** that allows users to query a **SQLite database** in **natural language**.   Th... | `Python` |
 
-### 📊 Machine Learning, Data Science & Hackathons (12)
+</details>
+
+<details>
+<summary><strong>📊 Machine Learning, Data Science & Hackathons (12)</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -248,6 +264,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 | [**Loan_Prediction**](https://github.com/Abdul-Insighht/Loan_Prediction) | Code-verified AI/ML repository. | `Jupyter Notebook` |
 | [**Line-Follower-Detection**](https://github.com/Abdul-Insighht/Line-Follower-Detection) | Code-verified AI/ML repository. | `Python` |
 | [**sala-predictionry**](https://github.com/Abdul-Insighht/sala-predictionry) | Code-verified AI/ML repository. | `Python` |
+
+</details>
 <!-- REPOS:END -->
 
 <div align="center">
@@ -290,28 +308,13 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 📈 GitHub Analytics
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdul-Insighht&theme=tokyonight&hide_border=true&background=0D1117&stroke=0891B2&ring=00D9FF&fire=F85D7F&currStreakNum=F85D7F&sideNums=F85D7F" alt="GitHub Streak" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Abdul-Insighht&show_icons=true&theme=tokyonight&locale=en&layout=compact&hide=Jupyter%20Notebook&langs_count=8&bg_color=0D1117&hide_border=true" alt="Top Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdul-Insighht&show_icons=true&theme=tokyonight&bg_color=0D1117&hide_border=true" height="165" alt="GitHub Stats" />
-</div>
-
-<br>
+## 📈 Contribution Activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake.svg" />
-    <img alt="Snake Contribution Graph" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" width="100%" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -334,13 +337,6 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <a href="https://abdul-rehman-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abdul-Insighht&color=0891B2&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Abdul-Insighht?label=Followers&style=for-the-badge&color=0077B5" alt="Followers"/>
 </div>
 
 <br>

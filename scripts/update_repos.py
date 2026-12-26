@@ -83,7 +83,8 @@ def render_directory(repos: list[dict]) -> str:
         items = sorted(grouped[cat], key=lambda x: x.get("updated_at", ""), reverse=True)
         if not items:
             continue
-        lines.append(f"### {cat} ({len(items)})")
+        lines.append(f"<details>")
+        lines.append(f"<summary><strong>{cat} ({len(items)})</strong></summary>")
         lines.append("")
         lines.append("| Repository | Description | Stack |")
         lines.append("|---|---|---|")
@@ -95,6 +96,8 @@ def render_directory(repos: list[dict]) -> str:
                 desc = desc[:117].rstrip() + "..."
             lang = r.get("language") or "Python"
             lines.append(f"| [**{name}**]({url}) | {desc} | `{lang}` |")
+        lines.append("")
+        lines.append("</details>")
         lines.append("")
 
     return "\n".join(lines).rstrip()
