@@ -19,7 +19,7 @@
   <a href="https://abdul-rehman-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio" />
   </a>
-  <a href="./Resume(Hafiz%20Abdul%20Rehman).pdf" target="_blank">
+  <a href="./Hafiz_Abdul_Rehman_CV.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Download%20CV-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" />
   </a>
   <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/" target="_blank">
@@ -148,6 +148,107 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </td>
 </tr>
 </table>
+
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="divider"/>
+</div>
+
+## 📚 Complete Repository Directory (Auto-Updated)
+
+<!-- REPOS:START -->
+<sub>Automatically synced with all **61 public repositories** on `Abdul-Insighht` (Last updated: `2026-12-26 UTC`).</sub>
+
+### 🔬 Research & Remote Sensing Segmentation (15)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**SOCT-SAM**](https://github.com/Abdul-Insighht/SOCT-SAM) | Code-verified AI/ML repository. | `Python` |
+| [**Final_RRSIS**](https://github.com/Abdul-Insighht/Final_RRSIS) | Code-verified AI/ML repository. | `Python` |
+| [**Awesome-RRSIS-Survey**](https://github.com/Abdul-Insighht/Awesome-RRSIS-Survey) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_OT_B**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_OT_B) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_GPG**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_GPG) | Code-verified AI/ML repository. | `Python` |
+| [**RRSIS_OT_V4**](https://github.com/Abdul-Insighht/RRSIS_OT_V4) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_UOT_new**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_UOT_new) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_OT_SAM_new**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_OT_SAM_new) | Code-verified AI/ML repository. | `Python` |
+| [**depth_anything_v3_deepstream**](https://github.com/Abdul-Insighht/depth_anything_v3_deepstream) | Code-verified AI/ML repository. | `C++` |
+| [**object_detection_dinov3**](https://github.com/Abdul-Insighht/object_detection_dinov3) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_UOT-main**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_UOT-main) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_UOT**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_UOT) | Code-verified AI/ML repository. | `Python` |
+| [**New_UOT_SAM**](https://github.com/Abdul-Insighht/New_UOT_SAM) | Code-verified AI/ML repository. | `Python` |
+| [**RRSIS_SAM3**](https://github.com/Abdul-Insighht/RRSIS_SAM3) | Code-verified AI/ML repository. | `Python` |
+| [**Enhanced_RRSIS_Unbalanced_OT_SAM**](https://github.com/Abdul-Insighht/Enhanced_RRSIS_Unbalanced_OT_SAM) | Code-verified AI/ML repository. | `Python` |
+
+### 🤖 Autonomous Agents & Voice AI (8)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**AutoMobius**](https://github.com/Abdul-Insighht/AutoMobius) | AutoMobius (Powered by ARTEMIS) — Autonomous Voice-Controlled Android Agent & Live Mobile Controller with LangGraph,... | `Python` |
+| [**autonomous-ebay-shopping-assistant**](https://github.com/Abdul-Insighht/autonomous-ebay-shopping-assistant) | ARTEMIS - Autonomous eBay Shopping Assistant with Unified Shopkeeper AI, Live Browse/Taxonomy APIs, and Mobile WebSoc... | `Python` |
+| [**ai-clinic-calling-agent**](https://github.com/Abdul-Insighht/ai-clinic-calling-agent) | Code-verified AI/ML repository. | `TypeScript` |
+| [**snakegame**](https://github.com/Abdul-Insighht/snakegame) | Code-verified AI/ML repository. | `Python` |
+| [**AI-Virtual-Mouse**](https://github.com/Abdul-Insighht/AI-Virtual-Mouse) | Code-verified AI/ML repository. | `Python` |
+| [**Barber-Salon-Chatbot-Assistent-Using-Rag**](https://github.com/Abdul-Insighht/Barber-Salon-Chatbot-Assistent-Using-Rag) | A complete barber salon booking system with AI chatbot, built with FastAPI, Streamlit, n8n and Supabase. | `Python` |
+| [**AI-Global-World-Wide-Travel-Assistant-Planner**](https://github.com/Abdul-Insighht/AI-Global-World-Wide-Travel-Assistant-Planner) | An intelligent travel planning application that creates personalized itineraries based on your budget, preferences, a... | `Python` |
+| [**Subway-Surfer-Virtual-Controller**](https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller) | Code-verified AI/ML repository. | `Python` |
+
+### 🏥 Medical AI & Healthcare (6)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**ai-rcm-automation-platform**](https://github.com/Abdul-Insighht/ai-rcm-automation-platform) | AI-powered, human-supervised US Medical Billing & Revenue Cycle Management (RCM) workbench — FHIR R4, 270/271 eligibi... | `Python` |
+| [**Covid-Detection-from-CT-scan-images-using-TDA**](https://github.com/Abdul-Insighht/Covid-Detection-from-CT-scan-images-using-TDA) | Code-verified AI/ML repository. | `Python` |
+| [**medical-xray-classification**](https://github.com/Abdul-Insighht/medical-xray-classification) | Code-verified AI/ML repository. | `Python` |
+| [**Brain-Tumour-Segmentation**](https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation) | Code-verified AI/ML repository. | `Python` |
+| [**Calories-Advisor-ChatBot**](https://github.com/Abdul-Insighht/Calories-Advisor-ChatBot) | Calories Advisor is a Python-based application designed to help users track and manage their calorie intake.   It pro... | `Python` |
+| [**Kidney-Disease-Classification-DL**](https://github.com/Abdul-Insighht/Kidney-Disease-Classification-DL) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+
+### 👁️ Computer Vision, Tracking & Edge AI (15)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**Products-10K-Image-Classification**](https://github.com/Abdul-Insighht/Products-10K-Image-Classification) | Code-verified AI/ML repository. | `Python` |
+| [**instance-segmentation**](https://github.com/Abdul-Insighht/instance-segmentation) | Code-verified AI/ML repository. | `Python` |
+| [**Social-Distance-Violation-System**](https://github.com/Abdul-Insighht/Social-Distance-Violation-System) | Code-verified AI/ML repository. | `Python` |
+| [**illegal-Parking-Detection**](https://github.com/Abdul-Insighht/illegal-Parking-Detection) | Code-verified AI/ML repository. | `Python` |
+| [**Sign-Lang-to-text-and-speech-conversation**](https://github.com/Abdul-Insighht/Sign-Lang-to-text-and-speech-conversation) | Code-verified AI/ML repository. | `Python` |
+| [**real-tiem-gaze-emotion-tracking**](https://github.com/Abdul-Insighht/real-tiem-gaze-emotion-tracking) | Code-verified AI/ML repository. | `Python` |
+| [**Vehicle-Detection-Counting-Using_YOLO_and_Masking**](https://github.com/Abdul-Insighht/Vehicle-Detection-Counting-Using_YOLO_and_Masking) | Code-verified AI/ML repository. | `Python` |
+| [**Human_Activity_Recognition**](https://github.com/Abdul-Insighht/Human_Activity_Recognition) | Code-verified AI/ML repository. | `Python` |
+| [**Real-Time-Football-Player-Team-Tracking**](https://github.com/Abdul-Insighht/Real-Time-Football-Player-Team-Tracking) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**Vehicle-Speed-Detection-System**](https://github.com/Abdul-Insighht/Vehicle-Speed-Detection-System) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**Vehicle-Detection-Project**](https://github.com/Abdul-Insighht/Vehicle-Detection-Project) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**License_Plate_Detection**](https://github.com/Abdul-Insighht/License_Plate_Detection) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**Social-Distance-Violation_System**](https://github.com/Abdul-Insighht/Social-Distance-Violation_System) | Code-verified AI/ML repository. | `Python` |
+| [**caltech101_Image_classification**](https://github.com/Abdul-Insighht/caltech101_Image_classification) | Code-verified AI/ML repository. | `Python` |
+| [**neural_Networks_Digit_Counting_3D**](https://github.com/Abdul-Insighht/neural_Networks_Digit_Counting_3D) | Code-verified AI/ML repository. | `TypeScript` |
+
+### 💬 RAG, LLMs & Conversational AI (5)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**Student-Conversational-YouTube-RAG-System-**](https://github.com/Abdul-Insighht/Student-Conversational-YouTube-RAG-System-) | This project demonstrates how AI + RAG can revolutionize education, turning YouTube into a smart, interactive learnin... | `Python` |
+| [**Research_Components_Extractor_Using_Rag**](https://github.com/Abdul-Insighht/Research_Components_Extractor_Using_Rag) | This project implements a Research Components Extractor using a Retrieval-Augmented Generation (RAG) approach. It ext... | `Python` |
+| [**Conservational-Chatbot**](https://github.com/Abdul-Insighht/Conservational-Chatbot) | This project is a chatbot application built with **Node.js** (server) and **Python** (chatbot logic using Gemini API)... | `JavaScript` |
+| [**Application-Tracking-System-Using-RAG**](https://github.com/Abdul-Insighht/Application-Tracking-System-Using-RAG) | This project is an **Applicant Tracking System (ATS)** built with **Python**. It helps manage resumes, job applicatio... | `Python` |
+| [**Text-to-SQL-Assistent**](https://github.com/Abdul-Insighht/Text-to-SQL-Assistent) | An **AI-driven Streamlit application** that allows users to query a **SQLite database** in **natural language**.   Th... | `Python` |
+
+### 📊 Machine Learning, Data Science & Hackathons (12)
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**AbdulRehman-Portfolio**](https://github.com/Abdul-Insighht/AbdulRehman-Portfolio) | Code-verified AI/ML repository. | `TypeScript` |
+| [**Recommendation-System**](https://github.com/Abdul-Insighht/Recommendation-System) | Code-verified AI/ML repository. | `Python` |
+| [**CogniFlow**](https://github.com/Abdul-Insighht/CogniFlow) | Code-verified AI/ML repository. | `JavaScript` |
+| [**VendorSentinel**](https://github.com/Abdul-Insighht/VendorSentinel) | Code-verified AI/ML repository. | `Python` |
+| [**neuralnexus**](https://github.com/Abdul-Insighht/neuralnexus) | Code-verified AI/ML repository. | `HTML` |
+| [**ML-Projects**](https://github.com/Abdul-Insighht/ML-Projects) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**EDA-Projects**](https://github.com/Abdul-Insighht/EDA-Projects) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**All-the-Intermediate-Colleges-in-Pakistan-EDA**](https://github.com/Abdul-Insighht/All-the-Intermediate-Colleges-in-Pakistan-EDA) | Code-verified AI/ML repository. | `Python` |
+| [**Movie-Recommendation-System**](https://github.com/Abdul-Insighht/Movie-Recommendation-System) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**Loan_Prediction**](https://github.com/Abdul-Insighht/Loan_Prediction) | Code-verified AI/ML repository. | `Jupyter Notebook` |
+| [**Line-Follower-Detection**](https://github.com/Abdul-Insighht/Line-Follower-Detection) | Code-verified AI/ML repository. | `Python` |
+| [**sala-predictionry**](https://github.com/Abdul-Insighht/sala-predictionry) | Code-verified AI/ML repository. | `Python` |
+<!-- REPOS:END -->
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
