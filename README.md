@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:0891B2&height=200&section=header&text=Hafiz%20Abdul%20Rehman&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%26%20Engineer%20%7C%20Generative%20AI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Computer%20Vision%20%C2%B7%20Medical%20AI&descSize=15&descAlignY=58"/>
+  <img width="100%" src="./assets/header.svg" alt="Hafiz Abdul Rehman — AI Researcher &amp; Engineer"/>
 </div>
 
 <p align="center">
@@ -16,18 +16,10 @@
 </p>
 
 <div align="center">
-  <a href="https://abdul-rehman-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio" />
-  </a>
-  <a href="./Hafiz_Abdul_Rehman_CV.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Download%20CV-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" />
-  </a>
-  <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hafizrehman3321@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://abdul-rehman-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio" /></a>
+  <a href="./Hafiz_Abdul_Rehman_CV.pdf" target="_blank"><img src="https://img.shields.io/badge/Download%20CV-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" /></a>
+  <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hafizrehman3321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 <br>
@@ -325,18 +317,10 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 ## 🌐 Connect & Contact
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:hafizrehman3321@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/Abdul-Insighht">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://abdul-rehman-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hafizrehman3321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Abdul-Insighht"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://abdul-rehman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </div>
 
 <br>
