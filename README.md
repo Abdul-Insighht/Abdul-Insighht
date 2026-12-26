@@ -300,29 +300,23 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🎮 Contribution Games & Interactive Showcase
+## 🎮 Contribution Graph & Interactive Vision Games
 
 <div align="center">
 
-### 👾 Pac-Man Contribution Graph
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph.svg" />
     <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/pacman-contribution-graph-dark.svg" width="100%" />
   </picture>
 
-<br><br>
+<br>
 
-### 🐍 Snake Eating Contributions
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Abdul-Insighht/Abdul-Insighht/output/github-snake-dark.svg" width="100%" />
-  </picture>
+  <a href="https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller"><img src="https://img.shields.io/badge/Subway%20Surfers-Hand%20Controller-0891B2?style=flat-square&logo=mediapipe&logoColor=white" alt="Subway Surfers Hand Controller"/></a>
+  <a href="https://github.com/Abdul-Insighht/snakegame"><img src="https://img.shields.io/badge/Snake%20Game-Gesture%20Controlled-10B981?style=flat-square&logo=opencv&logoColor=white" alt="Gesture Snake Game"/></a>
+  <a href="https://github.com/Abdul-Insighht/AI-Virtual-Mouse"><img src="https://img.shields.io/badge/AI%20Virtual%20Mouse-Touchless%20HCI-6366F1?style=flat-square&logo=python&logoColor=white" alt="AI Virtual Mouse"/></a>
 
 </div>
-
-**Interactive Vision & Gesture Games:** [Subway Surfers Virtual Hand Controller](https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller) · [Gesture-Controlled Snake Game](https://github.com/Abdul-Insighht/snakegame) · [AI Virtual Mouse](https://github.com/Abdul-Insighht/AI-Virtual-Mouse)
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
