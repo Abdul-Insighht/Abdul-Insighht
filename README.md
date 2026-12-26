@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-research--publications">Research</a> •
-  <a href="#-industry-experience">Experience</a> •
-  <a href="#-featured-ai--engineering-projects">Projects</a> •
-  <a href="#-complete-repository-directory-auto-updated">All Repos</a> •
-  <a href="#-connect--contact">Contact</a>
+  <a href="#user-content-about-me">About</a> •
+  <a href="#user-content-research--publications">Research</a> •
+  <a href="#user-content-industry-experience">Experience</a> •
+  <a href="#user-content-featured-ai--engineering-projects">Projects</a> •
+  <a href="#user-content-repositories-by-domain">Repositories</a> •
+  <a href="#user-content-connect--contact">Contact</a>
 </p>
 
 <div align="center">
@@ -28,7 +28,8 @@
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 👨‍💻 About Me
+<a id="about-me"></a>
+<img src="./assets/sections/about.svg" width="100%" alt="About Me"/>
 
 I am an **AI Researcher & Engineer** working at the intersection of **Computer Vision (Referring Image Segmentation & Optimal Transport)**, **Autonomous Multi-Agent Systems**, **Real-Time Voice AI**, and **Medical Imaging**.
 
@@ -42,7 +43,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🔬 Research & Publications
+<a id="research--publications"></a>
+<img src="./assets/sections/research.svg" width="100%" alt="Research &amp; Publications"/>
 
 <table>
 <tr>
@@ -71,7 +73,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 💼 Industry Experience
+<a id="industry-experience"></a>
+<img src="./assets/sections/experience.svg" width="100%" alt="Industry Experience"/>
 
 ### **AI Researcher & Engineer** — *AiBit Soft* `2026 – Present`
 *Pakistan (On-site)*
@@ -96,7 +99,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🚀 Featured AI & Engineering Projects
+<a id="featured-ai--engineering-projects"></a>
+<img src="./assets/sections/projects.svg" width="100%" alt="Featured AI &amp; Engineering Projects"/>
 
 <table>
 <tr>
@@ -145,13 +149,12 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 📚 Complete Repository Directory (Auto-Updated)
+<a id="repositories-by-domain"></a>
+<img src="./assets/sections/repos.svg" width="100%" alt="Repositories by Domain"/>
 
 <!-- REPOS:START -->
-<sub>Automatically synced with all **61 public repositories** on `Abdul-Insighht` (Last updated: `2026-12-26 UTC`).</sub>
-
 <details>
-<summary><strong>🔬 Research & Remote Sensing Segmentation (15)</strong></summary>
+<summary><strong>Research & Remote Sensing Segmentation</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -174,7 +177,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </details>
 
 <details>
-<summary><strong>🤖 Autonomous Agents & Voice AI (8)</strong></summary>
+<summary><strong>Autonomous Agents & Voice AI</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -190,7 +193,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </details>
 
 <details>
-<summary><strong>🏥 Medical AI & Healthcare (6)</strong></summary>
+<summary><strong>Medical AI & Healthcare</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -204,7 +207,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </details>
 
 <details>
-<summary><strong>👁️ Computer Vision, Tracking & Edge AI (15)</strong></summary>
+<summary><strong>Computer Vision, Tracking & Edge AI</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -227,7 +230,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </details>
 
 <details>
-<summary><strong>💬 RAG, LLMs & Conversational AI (5)</strong></summary>
+<summary><strong>RAG, LLMs & Conversational AI</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -240,7 +243,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 </details>
 
 <details>
-<summary><strong>📊 Machine Learning, Data Science & Hackathons (12)</strong></summary>
+<summary><strong>Machine Learning, Data Science & Hackathons</strong></summary>
 
 | Repository | Description | Stack |
 |---|---|---|
@@ -264,7 +267,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🏆 Achievements & Honors
+<a id="achievements--honors"></a>
+<img src="./assets/sections/achievements.svg" width="100%" alt="Achievements &amp; Honors"/>
 
 - 🥇 **4th Place (out of 64 teams)** — GIFT University Final Year Project Display 2026 (*ROTSAM*)
 - 📊 **90th Percentile** — Pakistan National Skills Competency Test 2026 (34,000+ participants)
@@ -276,7 +280,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🛠️ Technical Stack
+<a id="technical-stack"></a>
+<img src="./assets/sections/stack.svg" width="100%" alt="Technical Stack"/>
 
 <div align="center">
 
@@ -300,7 +305,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🎮 Contribution Graph & Interactive Vision Games
+<a id="contribution-games"></a>
+<img src="./assets/sections/games.svg" width="100%" alt="Contribution Graph &amp; Vision Games"/>
 
 <div align="center">
 
@@ -322,7 +328,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
 </div>
 
-## 🌐 Connect & Contact
+<a id="connect--contact"></a>
+<img src="./assets/sections/contact.svg" width="100%" alt="Connect &amp; Contact"/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>

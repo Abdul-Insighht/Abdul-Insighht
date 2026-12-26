@@ -11,23 +11,23 @@ START_MARKER = "<!-- REPOS:START -->"
 END_MARKER = "<!-- REPOS:END -->"
 
 CATEGORIES = [
-    ("🔬 Research & Remote Sensing Segmentation", [
+    ("Research & Remote Sensing Segmentation", [
         "rrsis", "soct", "uot", "sam", "survey", "dinov3", "depth_anything"
     ]),
-    ("🤖 Autonomous Agents & Voice AI", [
+    ("Autonomous Agents & Voice AI", [
         "automobius", "clinic-calling", "voxdesk", "ebay", "salon", "travel-assistant", "virtual-controller", "virtual-mouse", "snakegame"
     ]),
-    ("🏥 Medical AI & Healthcare", [
+    ("Medical AI & Healthcare", [
         "rcm", "brain-tumour", "kidney", "xray", "covid", "tda", "calories"
     ]),
-    ("👁️ Computer Vision, Tracking & Edge AI", [
+    ("Computer Vision, Tracking & Edge AI", [
         "yolo", "vehicle", "license_plate", "parking", "football", "social-distance",
         "instance-segmentation", "caltech", "gaze", "sign-lang", "activity_recognition", "digit_counting", "products-10k"
     ]),
-    ("💬 RAG, LLMs & Conversational AI", [
+    ("RAG, LLMs & Conversational AI", [
         "rag", "chatbot", "sql", "ats", "application-tracking", "research_components"
     ]),
-    ("📊 Machine Learning, Data Science & Hackathons", []),
+    ("Machine Learning, Data Science & Hackathons", []),
 ]
 
 
@@ -73,18 +73,14 @@ def render_directory(repos: list[dict]) -> str:
     for r in repos:
         grouped[classify_repo(r)].append(r)
 
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    lines = [
-        f"<sub>Automatically synced with all **{len(repos)} public repositories** on `{USERNAME}` (Last updated: `{now} UTC`).</sub>",
-        "",
-    ]
+    lines = []
 
     for cat, _ in CATEGORIES:
         items = sorted(grouped[cat], key=lambda x: x.get("updated_at", ""), reverse=True)
         if not items:
             continue
-        lines.append(f"<details>")
-        lines.append(f"<summary><strong>{cat} ({len(items)})</strong></summary>")
+        lines.append("<details>")
+        lines.append(f"<summary><strong>{cat}</strong></summary>")
         lines.append("")
         lines.append("| Repository | Description | Stack |")
         lines.append("|---|---|---|")

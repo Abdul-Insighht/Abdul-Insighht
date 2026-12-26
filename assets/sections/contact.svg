@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="42" viewBox="0 0 900 42">
+  <defs>
+    <linearGradient id="g_contact" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="350" height="34" rx="8" fill="#0f172a"/>
+  <rect x="0" y="4" width="6" height="34" rx="3" fill="url(#g_contact)"/>
+  <text x="18" y="26" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4" fill="#f8fafc">Connect &amp; Contact</text>
+  <line x1="362" y1="21" x2="900" y2="21" stroke="url(#g_contact)" stroke-width="1.5" opacity="0.4"/>
+</svg>
