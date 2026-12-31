@@ -16,8 +16,8 @@
 </p>
 
 <div align="center">
-  <a href="https://abdul-insighht.github.io/AbdulRehman-Portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=00D9FF" alt="Portfolio" /></a>
-  <a href="./Resume_Hafiz_Abdul-Rehman.pdf" target="_blank"><img src="https://img.shields.io/badge/Download%20CV-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV" /></a>
+  <a href="https://abdulrehmanai.tech/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-abdulrehmanai.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="./Resume_Hafiz_Abdul-Rehman.pdf" target="_blank"><img src="https://img.shields.io/badge/Download%20CV-0F172A?style=for-the-badge&logo=readthedocs&logoColor=60A5FA" alt="Download CV" /></a>
   <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hafizrehman3321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
@@ -35,7 +35,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 
 - 🔬 **Research Experience**: Co-author on **SOCT-SAM** (*Submitted to IEEE/CVF CVPR 2027, Under Review*), lead developer of **ROTSAM** (text-guided Optimal Transport over SAM3 — **4th Place / 64 teams**), author of an **RRSIS Foundation-Model Survey**, and researcher on **Topological Data Analysis (TDA)** for chest CT classification.
 - 💼 **AI Researcher & Engineer** at **AiBit Soft** (2026 – Present) — architecting autonomous voice-controlled mobile agents (**AutoMobius / AURA OS**), real-time SIP/WebRTC voice receptionists (**VoxDesk AI**), and healthcare RCM automation (**AI RCM**).
-- 🎓 **BS in Data Science** (2022 – 2026) — GIFT University, Gujranwala | **CGPA: 3.68 / 4.0** (Semesters 7 & 8: **4.0 / 4.0**)
+- 🎓 **BS in Data Science** (2022 – 2026) — GIFT University, Gujranwala | **CGPA: 3.68 / 4.0**
 - 🌍 **International AI/ML Consultant** on **Upwork** (2025 – Present) — delivering end-to-end YOLO, OCR, and segmentation systems.
 - 📍 Gujranwala, Punjab, Pakistan
 
@@ -288,18 +288,23 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![NVIDIA CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=white)
 
 </div>
 
-- **Generative & Agentic AI**: LangGraph · LangChain · Multi-Agent Systems · RAG · LiveKit · Gemini · OpenAI · Llama · FAISS · Pinecone
+- **Generative & Agentic AI**: LangGraph · LangChain · MCP (Model Context Protocol) · Multi-Agent Systems · RAG · n8n · LiveKit · Gemini · OpenAI · Llama · FAISS · Pinecone
 - **Computer Vision**: SAM / SAM3 · YOLOv8/v11 · Mask R-CNN · U-Net · ByteTrack · OpenCV · EasyOCR · PaddleOCR · MediaPipe
-- **ML & Deep Learning**: PyTorch · TensorFlow / TFLite · Transformers · Scikit-learn · XGBoost · Topological Data Analysis (`giotto-tda`)
-- **Backend & Systems**: FastAPI · WebSockets · AsyncIO · Docker · DVC · MLflow · PostgreSQL · MongoDB · Android Accessibility
+- **ML & Deep Learning**: PyTorch · TensorFlow / TFLite · Hugging Face Transformers · Scikit-learn · XGBoost · Topological Data Analysis (`giotto-tda`)
+- **Backend, Cloud & MLOps**: FastAPI · WebSockets · AsyncIO · Docker · GitHub Actions (CI/CD) · DVC · MLflow · Supabase · PostgreSQL · MongoDB · NVIDIA CUDA · Linux · Android Accessibility
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="divider"/>
@@ -318,9 +323,9 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 
 <br>
 
-  <a href="https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller"><img src="https://img.shields.io/badge/Subway%20Surfers-Hand%20Controller-0891B2?style=flat-square&logo=mediapipe&logoColor=white" alt="Subway Surfers Hand Controller"/></a>
-  <a href="https://github.com/Abdul-Insighht/snakegame"><img src="https://img.shields.io/badge/Snake%20Game-Gesture%20Controlled-10B981?style=flat-square&logo=opencv&logoColor=white" alt="Gesture Snake Game"/></a>
-  <a href="https://github.com/Abdul-Insighht/AI-Virtual-Mouse"><img src="https://img.shields.io/badge/AI%20Virtual%20Mouse-Touchless%20HCI-6366F1?style=flat-square&logo=python&logoColor=white" alt="AI Virtual Mouse"/></a>
+  <a href="https://github.com/Abdul-Insighht/Subway-Surfer-Virtual-Controller"><img src="https://img.shields.io/badge/Subway%20Surfers-Hand%20Controller-2563EB?style=flat-square&logo=mediapipe&logoColor=white" alt="Subway Surfers Hand Controller"/></a>
+  <a href="https://github.com/Abdul-Insighht/snakegame"><img src="https://img.shields.io/badge/Snake%20Game-Gesture%20Controlled-1E40AF?style=flat-square&logo=opencv&logoColor=white" alt="Gesture Snake Game"/></a>
+  <a href="https://github.com/Abdul-Insighht/AI-Virtual-Mouse"><img src="https://img.shields.io/badge/AI%20Virtual%20Mouse-Touchless%20HCI-3B82F6?style=flat-square&logo=python&logoColor=white" alt="AI Virtual Mouse"/></a>
 
 </div>
 
@@ -334,8 +339,8 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 <div align="center">
   <a href="https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:hafizrehman3321@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Abdul-Insighht"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://abdul-insighht.github.io/AbdulRehman-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/Abdul-Insighht"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://abdulrehmanai.tech/"><img src="https://img.shields.io/badge/Portfolio-abdulrehmanai.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </div>
 
 <br>
