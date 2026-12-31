@@ -247,6 +247,7 @@ I am an **AI Researcher & Engineer** working at the intersection of **Computer V
 
 | Repository | Description | Stack |
 |---|---|---|
+| [**ripley-carwash-ai-assistant**](https://github.com/Abdul-Insighht/ripley-carwash-ai-assistant) | Ripley Car Wash booking platform with LiveKit + Gemini Live AI Calling Assistant | `TypeScript` |
 | [**AbdulRehman-Portfolio**](https://github.com/Abdul-Insighht/AbdulRehman-Portfolio) | Code-verified AI/ML repository. | `TypeScript` |
 | [**Recommendation-System**](https://github.com/Abdul-Insighht/Recommendation-System) | Code-verified AI/ML repository. | `Python` |
 | [**CogniFlow**](https://github.com/Abdul-Insighht/CogniFlow) | Code-verified AI/ML repository. | `JavaScript` |
